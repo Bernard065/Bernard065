@@ -65,6 +65,7 @@ I'm a full-stack software engineer passionate about building systems that are **
 
 | Project | Description | Stack |
 |---|---|---|
+| [AjiraPlus](https://github.com/Bernard065/ajiraplus) | A Kenya-first job discovery and career-support platform with searchable jobs, member subscriptions, M-Pesa payments, and CV/career tools | Next.js · React · TypeScript · Django REST Framework · PostgreSQL · Redis · Docker |
 | [Dev Overflow](https://github.com/Bernard065/dev-overflow) | A community-driven Q&A platform for developers, inspired by Stack Overflow | Next.js · TypeScript · MongoDB · Clerk · Tailwind · Shadcn UI |
 | [MindHire — Talent Acquisition Platform](https://github.com/Bernard065/talent-acquisition-platform) | Multi-tenant recruiting platform covering the full hiring lifecycle — requisitions, job postings, candidate review, interviews, offers, onboarding & offboarding | Next.js 16 · React 19 · FastAPI · PostgreSQL · Redis · Docker |
 
